@@ -11,8 +11,8 @@ Coursework for *Organización y Programación de Computadoras*. The exercises us
 Install Git for Windows and Visual Studio or Visual Studio Build Tools with **Desktop development with C++**, the MSVC x86 tools, and a Windows SDK. Open the **x86 Native Tools Command Prompt for VS 2022**. The following commands were verified on a clean checkout with the v143 toolset. They build into a new directory and use the Irvine headers and library supplied in the repository.
 
 ```bat
-git clone https://github.com/DiegoHuesos/x86-masm-coursework.git
-cd x86-masm-coursework
+git clone https://github.com/DiegoHuesos/x86-assembly-masm-coursework.git
+cd x86-assembly-masm-coursework
 mkdir build
 tar -xf Irvine.zip -C build Irvine/Irvine32.inc Irvine/Irvine32.lib Irvine/SmallWin.inc Irvine/VirtualKeys.inc
 ml /nologo /c /coff /Ibuild\Irvine /Fobuild\OpArrArg.obj asmFilesa\OpArrArg.asm
